@@ -49,7 +49,7 @@
 		"if-env": "^1.0.4",
 		"inquirer": "^8.2.4",
 		"jsonwebtoken": "^8.5.1",
-		"mongoose": "^6.3.0",
+		"mongoose": "^6.13.15",
 		"nanospinner": "^1.1.0",
 		"path": "^0.12.7"
 	},
